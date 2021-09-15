@@ -1,0 +1,11 @@
+Eyesight
+Copyright(c) 2018 KOG Corporation.
+All rights reserved.
+
+Eyesight is a standalone renderer, customized and optimized to brick rendering.
+Eyesight is based on Cycles v1.9.0.
+
+Cycles is an open source renderer, developed by the Blender project (www.blender.org, www.cycles-renderer.org)
+and available under the Apache License v2.
+
+Eyesight uses FFmpeg libraries v4.0.2 from the FFmpeg project under LPGLv2.1. KOG Corporation does not own FFmpeg and the relevant owners of FFmpeg can be found from www.ffmpeg.org.
