@@ -1,0 +1,63 @@
+﻿<?xml version='1.0' encoding='utf-8' ?>
+<eyesight>
+
+
+<!-- 'mjpeg' is the default codec of avi container, because both PC and Mac recoginize it without extra codecs installed. -->
+
+<movie_format name="avi-mjpeg"  ext=".avi"
+	container="avi" encoder="mjpeg" pixelformat="yuvj420p" 
+	qualityscale="2.0" 
+	use_autosplit="False">
+	<avoptions>
+		<avoption name="huffman" value="optimal"/>
+	</avoptions>
+</movie_format>
+
+
+<!-- 'ffv1' codec is used for saving interim results without loss. -->
+
+<movie_format name="avi-ffv1"  ext=".avi"
+	container="avi" encoder="ffv1"  
+	use_autosplit="False">
+</movie_format>
+
+
+
+<!-- 'mpeg4' is the default codec of mp4 container. Both PC and Mac recoginize it without extra codecs installed. -->
+
+<movie_format name="mp4-mpeg4" ext=".mp4"
+	container="mp4" encoder="mpeg4"
+	qualityscale="1.0" use_autosplit="False">
+</movie_format>
+
+
+<!-- 'mpeg4' is the default codec of mov container. Both PC and Mac recoginize it without extra codecs installed. -->
+
+<movie_format name="mov-mpeg4"   ext=".mov"
+	container="mov" encoder="mpeg4" 
+	qualityscale="1.0" 
+	use_autosplit="False">
+</movie_format>
+
+
+
+<movie_format name="gif-palette1" ext=".gif" 
+        container="avi" encoder="ffv1" 
+	filter="[0:v] split [a][b];[a] palettegen=stats_mode=diff [p];[b][p] paletteuse"
+        convert="-f gif"
+	use_autosplit="False">
+</movie_format>
+
+<movie_format name="gif-paletten" ext=".gif"
+	container="avi" encoder="ffv1" 
+	filter="[0:v] split [a][b];[a] palettegen=stats_mode=single [p];[b][p] paletteuse=new=1"
+        convert="-f gif"
+	use_autosplit="False">
+</movie_format>
+
+<movie_format name="gif-dither"  ext=".gif"
+	container="gif" encoder="gif"
+	use_autosplit="False">
+</movie_format>
+
+</eyesight>

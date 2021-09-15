@@ -1,0 +1,179 @@
+﻿<?xml version='1.0' encoding='utf-8' ?>
+<eyesight>
+
+
+<!-- .png -->
+<!-- nchannels: 1, 3, 4 지원 -->
+<!-- channel_type:  uint8, uint16 지원 -->
+
+
+<image_format name="png-rgba8"
+	format=".png"
+	nchannels="4"		
+	channel_type="uint8">	 
+</image_format>
+
+<image_format name="png-rgb8"
+	format=".png"
+	nchannels="3"	
+	channel_type="uint8">	 
+</image_format>
+
+<image_format name="png-rgba16"
+	format=".png"
+	nchannels="4"
+	channel_type="uint16">
+</image_format>
+
+<image_format name="png-rgb16"
+	format=".png"
+	nchannels="3"
+	channel_type="uint16">
+</image_format>
+
+
+<!-- .bmp -->
+<!-- nchannels: 3 지원 -->
+<!-- channel_type: uint8 지원 -->
+
+<image_format name="bmp-rgb8"
+	format=".bmp"
+	nchannels="3"	
+	channel_type="uint8">	
+</image_format>
+
+
+<!-- .gif -->
+<!-- nchannels: 3 지원 -->
+<!-- channel_type: uint8 지원 -->
+
+<image_format name="gif-rgb8"
+	format=".gif"
+	nchannels="3"			
+	channel_type="uint8">	 
+</image_format>
+
+
+<!-- .jpg -->
+<!-- nchannels: 3 지원 -->
+<!-- channel_type: uint8 지원 -->
+<!-- attribute int CompressionQuality : 1-100, quality of compression -->
+
+<image_format name="jpg-rgb8"
+	format=".jpg"
+	nchannels="3"	
+	channel_type="uint8">	
+	<attributes>
+		<attribute name="CompressionQuality" type="int" value="60"/>  
+	</attributes>
+</image_format>
+
+
+<!-- .tga -->
+<!-- nchannels: 1, 3, 4 지원 -->
+<!-- channel_type: uint8, uint16 지원 -->
+<!-- attribute string Compression : none / rle -->
+
+<image_format name="tga-rgba8"
+	format=".tga"
+	nchannels="4"	
+	channel_type="uint8">	
+	<attributes>
+		<attribute name="Compression" type="string" value="rle"/>  
+	</attributes>	
+</image_format>
+
+<image_format name="tga-rgb8"
+	format=".tga"
+	nchannels="3"
+	channel_type="uint8">
+	<attributes>
+		<attribute name="Compression" type="string" value="rle"/>  
+	</attributes>		
+</image_format>
+
+<image_format name="tga-rgba16"
+	format=".tga"
+	nchannels="4"	
+	channel_type="uint16">
+	<attributes>
+		<attribute name="Compression" type="string" value="rle"/>  
+	</attributes>	
+</image_format>
+
+<image_format name="tga-rgb16"
+	format=".tga"
+	nchannels="3"	
+	channel_type="uint16">
+	<attributes>
+		<attribute name="Compression" type="string" value="rle"/>  
+	</attributes>	
+</image_format>
+
+
+<!-- .hdr -->
+<!-- nchannels: 3 지원 -->
+<!-- channel_type: float 지원 -->
+
+<image_format name="hdr-rgb32f"
+	format=".hdr"
+	nchannels="3"	
+	channel_type="float">	
+</image_format>
+
+
+
+<!-- .tif -->
+<!-- nchannels: 1, 3, 4 지원 -->
+<!-- channel_type: uint8, uint16, uint32, float 지원 -->
+<!-- attribute int tiff:zipquality : 1-9(default is 6), a time-vs-quality knob for 'zip' compression -->
+
+<image_format name="tif-rgba8"
+	format=".tif"
+	nchannels="4"	
+	channel_type="uint8">
+</image_format>
+
+<image_format name="tif-rgb8"
+	format=".tif"
+	nchannels="3"		
+	channel_type="uint8">	
+</image_format>
+
+<image_format name="tif-rgba16"
+	format=".tif"
+	nchannels="4"		
+	channel_type="uint16">	 
+</image_format>
+
+<image_format name="tif-rgb16"
+	format=".tif"
+	nchannels="3"	
+	channel_type="uint16">	 
+</image_format>
+
+<image_format name="tif-rgba32"
+	format=".tif"
+	nchannels="4"		
+	channel_type="uint32">	 
+</image_format>
+
+<image_format name="tif-rgb32"
+	format=".tif"
+	nchannels="3"		
+	channel_type="uint32">	 
+</image_format>
+
+<image_format name="tif-rgba32f"
+	format=".tif"
+	nchannels="4"		
+	channel_type="float">	 
+</image_format>
+
+<image_format name="tif-rgb32f"
+	format=".tif"
+	nchannels="3"	
+	channel_type="float">	
+</image_format>	
+	
+</eyesight>

@@ -1,0 +1,537 @@
+﻿<?xml version='1.0' encoding='utf-8' ?>
+<eyesight> 
+   
+<preset name="DEFAULT">
+	<transform matrix="1.0 0.0 0.0 -58.71760940551758  0.0 1.0 0.0 -86.3525619506836  0.0 0.0 1.0 235.47894287109375  0.0 0.0 0.0 1.0 ">
+	   <light cast_shadow="True"  cvisibility.diffuse="True" cvisibility.glossy="True" cvisibility.scatter="True" cvisibility.shadow="True" cvisibility.transmission="True" max_bounces="1024" name="Hemi.003" samples="1" size="0" type="ambient" use_mis="True">
+		 <shader>
+		   <background_shader name="Background">
+			 <input name="Color" type="color" value="0.009999999776482582 0.009999999776482582 0.009999999776482582" />
+			  <input name="Strength" type="float" value="1.000000" />
+			</background_shader>
+			<connect from_node="Background" from_socket="Background" to_node="Output" to_socket="Surface" />
+		  </shader>
+		</light>
+	  </transform>
+	  
+	<transform matrix="0.0013235894730314612 0.019347118213772774 0.034984834492206573 -52.37095642089844  -0.026129644364118576 0.026911135762929916 -0.013893676921725273 -107.4300765991211  -0.03025709092617035 -0.022393781691789627 0.013528808020055294 238.57485961914062  0.0 0.0 0.0 1.0 ">
+	   <light cast_shadow="True"  cvisibility.diffuse="True" cvisibility.glossy="True" cvisibility.scatter="True" cvisibility.shadow="True" cvisibility.transmission="True" max_bounces="1024" name="Hemi" samples="1" size="0.5" type="distant" use_mis="True">
+		 <shader>
+		   <emission name="Emission">
+			 <input name="Color" type="color" value="1.0 1.0 1.0" />
+			  <input name="Strength" type="float" value="1.500000" />
+			</emission>
+			<connect from_node="Emission" from_socket="Emission" to_node="Output" to_socket="Surface" />
+		  </shader>
+		</light>
+	  </transform>
+	 
+	<transform matrix="0.02946559526026249 -0.011873871088027954 -0.024306202307343483 -85.95932006835938  -0.0005393967148847878 0.03567570075392723 -0.018081899732351303 -110.69775390625  0.02704606018960476 0.013647609390318394 0.026120014488697052 238.57485961914062  0.0 0.0 0.0 1.0 ">
+	   <light cast_shadow="True"  cvisibility.diffuse="True" cvisibility.glossy="True" cvisibility.scatter="True" cvisibility.shadow="True" cvisibility.transmission="True" max_bounces="1024" name="Hemi.001" samples="1" size="0.20000000298023224" type="distant" use_mis="True">
+		 <shader>
+		   <emission name="Emission">
+			 <input name="Color" type="color" value="1.0 1.0 1.0" />
+			  <input name="Strength" type="float" value="1.000000" />
+			</emission>
+			<connect from_node="Emission" from_socket="Emission" to_node="Output" to_socket="Surface" />
+		  </shader>
+		</light>
+	  </transform>
+	  
+	<transform matrix="0.00017690466484054923 0.032881300896406174 -0.022776970639824867 -85.95932006835938  -0.0241704061627388 0.018236352130770683 0.02613864094018936 -72.76507568359375  0.031871017068624496 0.013647609390318394 0.019949503242969513 238.57485961914062  0.0 0.0 0.0 1.0 ">
+	   <light cast_shadow="True"  cvisibility.diffuse="True" cvisibility.glossy="True" cvisibility.scatter="True" cvisibility.shadow="True" cvisibility.transmission="True" max_bounces="1024" name="Hemi.002" samples="1" size="0.10000000149011612" type="distant" use_mis="True">
+		 <shader>
+		   <emission name="Emission">
+			 <input name="Color" type="color" value="1.0 1.0 1.0" />
+			  <input name="Strength" type="float" value="2.000000" />
+			</emission>
+			<connect from_node="Emission" from_socket="Emission" to_node="Output" to_socket="Surface" />
+		  </shader>
+		</light>
+	  </transform>
+  </preset>
+  
+<preset name="BUILD_FL">
+	<transform matrix="0.02946559526026249 -0.011873871088027954 -0.024306202307343483 -20.362510681152344  -0.0005393967148847878 0.03567570075392723 -0.018081899732351303 -27.239154815673828  0.02704606018960476 0.013647609390318394 0.026120014488697052 114.25814819335938  0.0 0.0 0.0 1.0 ">
+	   <light cast_shadow="True"  cvisibility.diffuse="True" cvisibility.glossy="True" cvisibility.scatter="True" cvisibility.shadow="True" cvisibility.transmission="True" max_bounces="1024" name="Light_FL" samples="1" size="1.0" type="distant" use_mis="True">
+		 <shader>
+		   <emission name="Emission">
+			 <input name="Color" type="color" value="1.0 1.0 1.0" />
+			  <input name="Strength" type="float" value="3.000000" />
+			</emission>
+			<connect from_node="Emission" from_socket="Emission" to_node="Output" to_socket="Surface" />
+		  </shader>
+		</light>
+	  </transform>
+	  
+	<transform matrix="0.00017690466484054923 0.032881300896406174 -0.022776970639824867 -20.362510681152344  -0.0241704061627388 0.018236352130770683 0.02613864094018936 10.693522453308105  0.031871017068624496 0.013647609390318394 0.019949503242969513 94.61154174804688  0.0 0.0 0.0 1.0 ">
+	   <light cast_shadow="True"  cvisibility.diffuse="True" cvisibility.glossy="True" cvisibility.scatter="True" cvisibility.shadow="True" cvisibility.transmission="True" max_bounces="1024" name="Light_RL" samples="1" size="1.0" type="distant" use_mis="True">
+		 <shader>
+		   <emission name="Emission">
+			 <input name="Color" type="color" value="1.0 1.0 1.0" />
+			  <input name="Strength" type="float" value="1.000000" />
+			</emission>
+			<connect from_node="Emission" from_socket="Emission" to_node="Output" to_socket="Surface" />
+		  </shader>
+		</light>
+	  </transform>
+	  
+	<transform matrix="0.02706373669207096 0.016535228118300438 0.024375028908252716 13.225852966308594  -0.016418635845184326 0.035951390862464905 -0.006158546544611454 -23.971477508544922  -0.024453718215227127 -0.005838283337652683 0.03111160360276699 114.25814819335938  0.0 0.0 0.0 1.0 ">
+	   <light cast_shadow="True"  cvisibility.diffuse="True" cvisibility.glossy="True" cvisibility.scatter="True" cvisibility.shadow="True" cvisibility.transmission="True" max_bounces="1024" name="Light_FR" samples="1" size="1.0" type="distant" use_mis="True">
+		 <shader>
+		   <emission name="Emission">
+			 <input name="Color" type="color" value="1.0 1.0 1.0" />
+			  <input name="Strength" type="float" value="1.000000" />
+			</emission>
+			<connect from_node="Emission" from_socket="Emission" to_node="Output" to_socket="Surface" />
+		  </shader>
+		</light>
+	  </transform>
+	  
+	<transform matrix="-0.024170992895960808 0.017920203506946564 0.02635585516691208 21.778377532958984  5.4881482355995104e-05 -0.0330546610057354 0.022525273263454437 10.693522453308105  0.031871017068624496 0.013647609390318394 0.019949503242969513 94.61154174804688  0.0 0.0 0.0 1.0 ">
+	   <light cast_shadow="True"  cvisibility.diffuse="True" cvisibility.glossy="True" cvisibility.scatter="True" cvisibility.shadow="True" cvisibility.transmission="True" max_bounces="1024" name="Light_RR" samples="1" size="1.0" type="distant" use_mis="True">
+		 <shader>
+		   <emission name="Emission">
+			 <input name="Color" type="color" value="1.0 1.0 1.0" />
+			  <input name="Strength" type="float" value="1.000000" />
+			</emission>
+			<connect from_node="Emission" from_socket="Emission" to_node="Output" to_socket="Surface" />
+		  </shader>
+		</light>
+	  </transform>
+  </preset>
+  
+<preset name="BUILD_FR">  
+	<transform matrix="0.02946559526026249 -0.011873871088027954 -0.024306202307343483 -20.362510681152344  -0.0005393967148847878 0.03567570075392723 -0.018081899732351303 -27.239154815673828  0.02704606018960476 0.013647609390318394 0.026120014488697052 114.25814819335938  0.0 0.0 0.0 1.0 ">
+	   <light cast_shadow="True"  cvisibility.diffuse="True" cvisibility.glossy="True" cvisibility.scatter="True" cvisibility.shadow="True" cvisibility.transmission="True" max_bounces="1024" name="Light_FL" samples="1" size="1.0" type="distant" use_mis="True">
+		 <shader>
+		   <emission name="Emission">
+			 <input name="Color" type="color" value="1.0 1.0 1.0" />
+			  <input name="Strength" type="float" value="1.000000" />
+			</emission>
+			<connect from_node="Emission" from_socket="Emission" to_node="Output" to_socket="Surface" />
+		  </shader>
+		</light>
+	  </transform>
+	  
+	<transform matrix="0.00017690466484054923 0.032881300896406174 -0.022776970639824867 -20.362510681152344  -0.0241704061627388 0.018236352130770683 0.02613864094018936 10.693522453308105  0.031871017068624496 0.013647609390318394 0.019949503242969513 94.61154174804688  0.0 0.0 0.0 1.0 ">
+	   <light cast_shadow="True"  cvisibility.diffuse="True" cvisibility.glossy="True" cvisibility.scatter="True" cvisibility.shadow="True" cvisibility.transmission="True" max_bounces="1024" name="Light_RL" samples="1" size="1.0" type="distant" use_mis="True">
+		 <shader>
+		   <emission name="Emission">
+			 <input name="Color" type="color" value="1.0 1.0 1.0" />
+			  <input name="Strength" type="float" value="1.000000" />
+			</emission>
+			<connect from_node="Emission" from_socket="Emission" to_node="Output" to_socket="Surface" />
+		  </shader>
+		</light>
+	  </transform>
+	  
+	<transform matrix="0.02706373669207096 0.016535228118300438 0.024375028908252716 13.225852966308594  -0.016418635845184326 0.035951390862464905 -0.006158546544611454 -23.971477508544922  -0.024453718215227127 -0.005838283337652683 0.03111160360276699 114.25814819335938  0.0 0.0 0.0 1.0 ">
+	   <light cast_shadow="True"  cvisibility.diffuse="True" cvisibility.glossy="True" cvisibility.scatter="True" cvisibility.shadow="True" cvisibility.transmission="True" max_bounces="1024" name="Light_FR" samples="1" size="1.0" type="distant" use_mis="True">
+		 <shader>
+		   <emission name="Emission">
+			 <input name="Color" type="color" value="1.0 1.0 1.0" />
+			  <input name="Strength" type="float" value="3.000000" />
+			</emission>
+			<connect from_node="Emission" from_socket="Emission" to_node="Output" to_socket="Surface" />
+		  </shader>
+		</light>
+	  </transform>
+	  
+	<transform matrix="-0.024170992895960808 0.017920203506946564 0.02635585516691208 21.778377532958984  5.4881482355995104e-05 -0.0330546610057354 0.022525273263454437 10.693522453308105  0.031871017068624496 0.013647609390318394 0.019949503242969513 94.61154174804688  0.0 0.0 0.0 1.0 ">
+	   <light cast_shadow="True"  cvisibility.diffuse="True" cvisibility.glossy="True" cvisibility.scatter="True" cvisibility.shadow="True" cvisibility.transmission="True" max_bounces="1024" name="Light_RR" samples="1" size="1.0" type="distant" use_mis="True">
+		 <shader>
+		   <emission name="Emission">
+			 <input name="Color" type="color" value="1.0 1.0 1.0" />
+			  <input name="Strength" type="float" value="1.000000" />
+			</emission>
+			<connect from_node="Emission" from_socket="Emission" to_node="Output" to_socket="Surface" />
+		  </shader>
+		</light>
+	  </transform>
+  </preset>
+  
+<preset name="BUILD_RL"> 
+	<transform matrix="0.02946559526026249 -0.011873871088027954 -0.024306202307343483 -20.362510681152344  -0.0005393967148847878 0.03567570075392723 -0.018081899732351303 -27.239154815673828  0.02704606018960476 0.013647609390318394 0.026120014488697052 114.25814819335938  0.0 0.0 0.0 1.0 ">
+	   <light cast_shadow="True"  cvisibility.diffuse="True" cvisibility.glossy="True" cvisibility.scatter="True" cvisibility.shadow="True" cvisibility.transmission="True" max_bounces="1024" name="Light_FL" samples="1" size="1.0" type="distant" use_mis="True">
+		 <shader>
+		   <emission name="Emission">
+			 <input name="Color" type="color" value="1.0 1.0 1.0" />
+			  <input name="Strength" type="float" value="1.000000" />
+			</emission>
+			<connect from_node="Emission" from_socket="Emission" to_node="Output" to_socket="Surface" />
+		  </shader>
+		</light>
+	  </transform>
+	  
+	<transform matrix="0.00017690466484054923 0.032881300896406174 -0.022776970639824867 -20.362510681152344  -0.0241704061627388 0.018236352130770683 0.02613864094018936 10.693522453308105  0.031871017068624496 0.013647609390318394 0.019949503242969513 94.61154174804688  0.0 0.0 0.0 1.0 ">
+	   <light cast_shadow="True"  cvisibility.diffuse="True" cvisibility.glossy="True" cvisibility.scatter="True" cvisibility.shadow="True" cvisibility.transmission="True" max_bounces="1024" name="Light_RL" samples="1" size="1.0" type="distant" use_mis="True">
+		 <shader>
+		   <emission name="Emission">
+			 <input name="Color" type="color" value="1.0 1.0 1.0" />
+			  <input name="Strength" type="float" value="3.000000" />
+			</emission>
+			<connect from_node="Emission" from_socket="Emission" to_node="Output" to_socket="Surface" />
+		  </shader>
+		</light>
+	  </transform>
+	  
+	<transform matrix="0.02706373669207096 0.016535228118300438 0.024375028908252716 13.225852966308594  -0.016418635845184326 0.035951390862464905 -0.006158546544611454 -23.971477508544922  -0.024453718215227127 -0.005838283337652683 0.03111160360276699 114.25814819335938  0.0 0.0 0.0 1.0 ">
+	   <light cast_shadow="True"  cvisibility.diffuse="True" cvisibility.glossy="True" cvisibility.scatter="True" cvisibility.shadow="True" cvisibility.transmission="True" max_bounces="1024" name="Light_FR" samples="1" size="1.0" type="distant" use_mis="True">
+		 <shader>
+		   <emission name="Emission">
+			 <input name="Color" type="color" value="1.0 1.0 1.0" />
+			  <input name="Strength" type="float" value="1.000000" />
+			</emission>
+			<connect from_node="Emission" from_socket="Emission" to_node="Output" to_socket="Surface" />
+		  </shader>
+		</light>
+	  </transform>
+	  
+	<transform matrix="-0.024170992895960808 0.017920203506946564 0.02635585516691208 21.778377532958984  5.4881482355995104e-05 -0.0330546610057354 0.022525273263454437 10.693522453308105  0.031871017068624496 0.013647609390318394 0.019949503242969513 94.61154174804688  0.0 0.0 0.0 1.0 ">
+	   <light cast_shadow="True"  cvisibility.diffuse="True" cvisibility.glossy="True" cvisibility.scatter="True" cvisibility.shadow="True" cvisibility.transmission="True" max_bounces="1024" name="Light_RR" samples="1" size="1.0" type="distant" use_mis="True">
+		 <shader>
+		   <emission name="Emission">
+			 <input name="Color" type="color" value="1.0 1.0 1.0" />
+			  <input name="Strength" type="float" value="1.000000" />
+			</emission>
+			<connect from_node="Emission" from_socket="Emission" to_node="Output" to_socket="Surface" />
+		  </shader>
+		</light>
+	  </transform>
+  </preset>
+  
+<preset name="BUILD_RR">
+	<transform matrix="0.02946559526026249 -0.011873871088027954 -0.024306202307343483 -20.362510681152344  -0.0005393967148847878 0.03567570075392723 -0.018081899732351303 -27.239154815673828  0.02704606018960476 0.013647609390318394 0.026120014488697052 114.25814819335938  0.0 0.0 0.0 1.0 ">
+	   <light cast_shadow="True"  cvisibility.diffuse="True" cvisibility.glossy="True" cvisibility.scatter="True" cvisibility.shadow="True" cvisibility.transmission="True" max_bounces="1024" name="Light_FL" samples="1" size="1.0" type="distant" use_mis="True">
+		 <shader>
+		   <emission name="Emission">
+			 <input name="Color" type="color" value="1.0 1.0 1.0" />
+			  <input name="Strength" type="float" value="1.000000" />
+			</emission>
+			<connect from_node="Emission" from_socket="Emission" to_node="Output" to_socket="Surface" />
+		  </shader>
+		</light>
+	  </transform>
+	  
+	<transform matrix="0.00017690466484054923 0.032881300896406174 -0.022776970639824867 -20.362510681152344  -0.0241704061627388 0.018236352130770683 0.02613864094018936 10.693522453308105  0.031871017068624496 0.013647609390318394 0.019949503242969513 94.61154174804688  0.0 0.0 0.0 1.0 ">
+	   <light cast_shadow="True"  cvisibility.diffuse="True" cvisibility.glossy="True" cvisibility.scatter="True" cvisibility.shadow="True" cvisibility.transmission="True" max_bounces="1024" name="Light_RL" samples="1" size="1.0" type="distant" use_mis="True">
+		 <shader>
+		   <emission name="Emission">
+			 <input name="Color" type="color" value="1.0 1.0 1.0" />
+			  <input name="Strength" type="float" value="1.000000" />
+			</emission>
+			<connect from_node="Emission" from_socket="Emission" to_node="Output" to_socket="Surface" />
+		  </shader>
+		</light>
+	  </transform>
+	  
+	<transform matrix="0.02706373669207096 0.016535228118300438 0.024375028908252716 13.225852966308594  -0.016418635845184326 0.035951390862464905 -0.006158546544611454 -23.971477508544922  -0.024453718215227127 -0.005838283337652683 0.03111160360276699 114.25814819335938  0.0 0.0 0.0 1.0 ">
+	   <light cast_shadow="True"  cvisibility.diffuse="True" cvisibility.glossy="True" cvisibility.scatter="True" cvisibility.shadow="True" cvisibility.transmission="True" max_bounces="1024" name="Light_FR" samples="1" size="1.0" type="distant" use_mis="True">
+		 <shader>
+		   <emission name="Emission">
+			 <input name="Color" type="color" value="1.0 1.0 1.0" />
+			  <input name="Strength" type="float" value="1.000000" />
+			</emission>
+			<connect from_node="Emission" from_socket="Emission" to_node="Output" to_socket="Surface" />
+		  </shader>
+		</light>
+	  </transform>
+	  
+	<transform matrix="-0.024170992895960808 0.017920203506946564 0.02635585516691208 21.778377532958984  5.4881482355995104e-05 -0.0330546610057354 0.022525273263454437 10.693522453308105  0.031871017068624496 0.013647609390318394 0.019949503242969513 94.61154174804688  0.0 0.0 0.0 1.0 ">
+	   <light cast_shadow="True"  cvisibility.diffuse="True" cvisibility.glossy="True" cvisibility.scatter="True" cvisibility.shadow="True" cvisibility.transmission="True" max_bounces="1024" name="Light_RR" samples="1" size="1.0" type="distant" use_mis="True">
+		 <shader>
+		   <emission name="Emission">
+			 <input name="Color" type="color" value="1.0 1.0 1.0" />
+			  <input name="Strength" type="float" value="3.000000" />
+			</emission>
+			<connect from_node="Emission" from_socket="Emission" to_node="Output" to_socket="Surface" />
+		  </shader>
+		</light>
+	  </transform>
+  </preset>  
+
+<preset name="MECHANIC_FL">
+	<transform matrix="-1.2980477809906006 -1.8887866735458374 4.564544200897217 117.3951416015625  1.2620015144348145 -4.689683437347412 -1.5816854238510132 -19.153854370117188  4.775974273681641 0.7258523106575012 1.6585277318954468 312.8705139160156  0.0 0.0 0.0 1.0 ">
+	   <light cast_shadow="True"  cvisibility.diffuse="True" cvisibility.glossy="True" cvisibility.scatter="True" cvisibility.shadow="True" cvisibility.transmission="True" max_bounces="1024" name="Light_Sub04" samples="1" size="0.10000000149011612" type="distant" use_mis="True">
+		 <shader>
+		   <emission name="Emission">
+			 <input name="Color" type="color" value="1.0 1.0 1.0" />
+			  <input name="Strength" type="float" value="0.200000" />
+			</emission>
+			<connect from_node="Emission" from_socket="Emission" to_node="Output" to_socket="Surface" />
+		  </shader>
+		</light>
+	  </transform>
+	  
+	<transform matrix="3.22656512260437 3.0434556007385254 -2.5326194763183594 15.180015563964844  -3.1598427295684814 0.010669425129890442 -4.0128278732299805 -67.67414093017578  -2.385828733444214 4.101800441741943 1.8895920515060425 327.7894287109375  0.0 0.0 0.0 1.0 ">
+	   <light cast_shadow="True"  cvisibility.diffuse="True" cvisibility.glossy="True" cvisibility.scatter="True" cvisibility.shadow="True" cvisibility.transmission="True" max_bounces="1024" name="Light_Main" samples="1" size="0.15000000596046448" type="distant" use_mis="True">
+		 <shader>
+		   <emission name="Emission">
+			 <input name="Color" type="color" value="1.0 1.0 1.0" />
+			  <input name="Strength" type="float" value="1.000000" />
+			</emission>
+			<connect from_node="Emission" from_socket="Emission" to_node="Output" to_socket="Surface" />
+		  </shader>
+		</light>
+	  </transform>
+	  
+	<transform matrix="0.6897705793380737 -0.5659677982330322 -13.182498931884766 -25.028982162475586  0.7933821678161621 0.05964777618646622 15.441130638122559 54.797149658203125  -0.35950925946235657 -0.9542577266693115 8.783685684204102 336.7864990234375  0.0 0.0 0.0 1.0 ">
+	   <light cast_shadow="True"  cvisibility.diffuse="True" cvisibility.glossy="True" cvisibility.scatter="True" cvisibility.shadow="True" cvisibility.transmission="True" max_bounces="1024" name="Light_Sub02" samples="1" size="0.30000001192092896" type="distant" use_mis="True">
+		 <shader>
+		   <emission name="Emission">
+			 <input name="Color" type="color" value="1.0 1.0 1.0" />
+			  <input name="Strength" type="float" value="0.300000" />
+			</emission>
+			<connect from_node="Emission" from_socket="Emission" to_node="Output" to_socket="Surface" />
+		  </shader>
+		</light>
+	  </transform>
+	  
+	<transform matrix="2.870922088623047 2.8884410858154297 -3.0825676918029785 -14.646636962890625  -2.73988676071167 -1.5636177062988281 -4.016917705535889 -64.36009216308594  -3.2153279781341553 3.91145920753479 0.6705657839775085 327.7894287109375  0.0 0.0 0.0 1.0 ">
+	   <light cast_shadow="True"  cvisibility.diffuse="True" cvisibility.glossy="True" cvisibility.scatter="True" cvisibility.shadow="True" cvisibility.transmission="True" max_bounces="1024" name="Light_Sub01" samples="1" size="0.800000011920929" type="distant" use_mis="True">
+		 <shader>
+		   <emission name="Emission">
+			 <input name="Color" type="color" value="1.0 1.0 1.0" />
+			  <input name="Strength" type="float" value="0.500000" />
+			</emission>
+			<connect from_node="Emission" from_socket="Emission" to_node="Output" to_socket="Surface" />
+		  </shader>
+		</light>
+	  </transform>
+	  
+	<transform matrix="-0.4514111876487732 -0.4784010648727417 -7.849425315856934 27.341209411621094  0.0033155889250338078 -0.48955008387565613 11.751940727233887 70.05552673339844  -0.6199080944061279 0.34574875235557556 5.778732776641846 322.7646179199219  0.0 0.0 0.0 1.0 ">
+	   <light cast_shadow="True"  cvisibility.diffuse="True" cvisibility.glossy="True" cvisibility.scatter="True" cvisibility.shadow="True" cvisibility.transmission="True" max_bounces="1024" name="Light_Sub03" samples="1" size="0.15000000596046448" type="distant" use_mis="True">
+		 <shader>
+		   <emission name="Emission">
+			 <input name="Color" type="color" value="0.22025635838508606 0.22025635838508606 0.22025635838508606" />
+			  <input name="Strength" type="float" value="1.000000" />
+			</emission>
+			<connect from_node="Emission" from_socket="Emission" to_node="Output" to_socket="Surface" />
+		  </shader>
+		</light>
+	  </transform>
+  </preset>
+
+<preset name="MECHANIC_FR">
+	<transform matrix="-1.2620012760162354 4.689683437347412 1.5816845893859863 37.93492889404297  -1.2980480194091797 -1.8887858390808105 4.564544677734375 88.07991027832031  4.775974273681641 0.7258523106575012 1.6585277318954468 312.8705139160156  0.0 0.0 0.0 1.0 ">
+	   <light cast_shadow="True"  cvisibility.diffuse="True" cvisibility.glossy="True" cvisibility.scatter="True" cvisibility.shadow="True" cvisibility.transmission="True" max_bounces="1024" name="Light_Sub04" samples="1" size="0.10000000149011612" type="distant" use_mis="True">
+		 <shader>
+		   <emission name="Emission">
+			 <input name="Color" type="color" value="1.0 1.0 1.0" />
+			  <input name="Strength" type="float" value="0.200000" />
+			</emission>
+			<connect from_node="Emission" from_socket="Emission" to_node="Output" to_socket="Surface" />
+		  </shader>
+		</light>
+	  </transform>
+	  
+	<transform matrix="3.1598429679870605 -0.010669195093214512 4.0128278732299805 86.45520782470703  3.226564645767212 3.0434556007385254 -2.5326197147369385 -14.13521957397461  -2.385828733444214 4.101800441741943 1.8895920515060425 327.7894287109375  0.0 0.0 0.0 1.0 ">
+	   <light cast_shadow="True"  cvisibility.diffuse="True" cvisibility.glossy="True" cvisibility.scatter="True" cvisibility.shadow="True" cvisibility.transmission="True" max_bounces="1024" name="Light_Main" samples="1" size="0.15000000596046448" type="distant" use_mis="True">
+		 <shader>
+		   <emission name="Emission">
+			 <input name="Color" type="color" value="1.0 1.0 1.0" />
+			  <input name="Strength" type="float" value="1.000000" />
+			</emission>
+			<connect from_node="Emission" from_socket="Emission" to_node="Output" to_socket="Surface" />
+		  </shader>
+		</light>
+	  </transform>
+	  
+	<transform matrix="-0.7933821082115173 -0.0596478208899498 -15.441130638122559 -36.016090393066406  0.6897706389427185 -0.5659677982330322 -13.182498931884766 -54.344207763671875  -0.35950925946235657 -0.9542577266693115 8.783685684204102 336.7864990234375  0.0 0.0 0.0 1.0 ">
+	   <light cast_shadow="True"  cvisibility.diffuse="True" cvisibility.glossy="True" cvisibility.scatter="True" cvisibility.shadow="True" cvisibility.transmission="True" max_bounces="1024" name="Light_Sub02" samples="1" size="0.30000001192092896" type="distant" use_mis="True">
+		 <shader>
+		   <emission name="Emission">
+			 <input name="Color" type="color" value="1.0 1.0 1.0" />
+			  <input name="Strength" type="float" value="0.300000" />
+			</emission>
+			<connect from_node="Emission" from_socket="Emission" to_node="Output" to_socket="Surface" />
+		  </shader>
+		</light>
+	  </transform>
+	  
+	<transform matrix="2.739887237548828 1.5636181831359863 4.016916751861572 83.14115905761719  2.8709216117858887 2.8884408473968506 -3.0825679302215576 -43.96187210083008  -3.2153279781341553 3.91145920753479 0.6705657839775085 327.7894287109375  0.0 0.0 0.0 1.0 ">
+	   <light cast_shadow="True"  cvisibility.diffuse="True" cvisibility.glossy="True" cvisibility.scatter="True" cvisibility.shadow="True" cvisibility.transmission="True" max_bounces="1024" name="Light_Sub01" samples="1" size="0.800000011920929" type="distant" use_mis="True">
+		 <shader>
+		   <emission name="Emission">
+			 <input name="Color" type="color" value="1.0 1.0 1.0" />
+			  <input name="Strength" type="float" value="0.500000" />
+			</emission>
+			<connect from_node="Emission" from_socket="Emission" to_node="Output" to_socket="Surface" />
+		  </shader>
+		</light>
+	  </transform>
+	  
+	<transform matrix="-0.003315569367259741 0.48955008387565613 -11.75193977355957 -51.27445983886719  -0.4514111876487732 -0.4784010648727417 -7.84942626953125 -1.9740142822265625  -0.6199080944061279 0.34574875235557556 5.778732776641846 322.7646179199219  0.0 0.0 0.0 1.0 ">
+	   <light cast_shadow="True"  cvisibility.diffuse="True" cvisibility.glossy="True" cvisibility.scatter="True" cvisibility.shadow="True" cvisibility.transmission="True" max_bounces="1024" name="Light_Sub03" samples="1" size="0.15000000596046448" type="distant" use_mis="True">
+		 <shader>
+		   <emission name="Emission">
+			 <input name="Color" type="color" value="0.22025635838508606 0.22025635838508606 0.22025635838508606" />
+			  <input name="Strength" type="float" value="1.000000" />
+			</emission>
+			<connect from_node="Emission" from_socket="Emission" to_node="Output" to_socket="Surface" />
+		  </shader>
+		</light>
+	  </transform>
+  </preset>  
+
+<preset name="MECHANIC_RL">
+	<transform matrix="1.262001633644104 -4.689682960510254 -1.5816861391067505 10.161384582519531  1.298047661781311 1.8887875080108643 -4.564543724060059 -98.61407470703125  4.775974273681641 0.7258523106575012 1.6585277318954468 312.8705139160156  0.0 0.0 0.0 1.0 ">
+	   <light cast_shadow="True"  cvisibility.diffuse="True" cvisibility.glossy="True" cvisibility.scatter="True" cvisibility.shadow="True" cvisibility.transmission="True" max_bounces="1024" name="Light_Sub04" samples="1" size="0.10000000149011612" type="distant" use_mis="True">
+		 <shader>
+		   <emission name="Emission">
+			 <input name="Color" type="color" value="1.0 1.0 1.0" />
+			  <input name="Strength" type="float" value="0.200000" />
+			</emission>
+			<connect from_node="Emission" from_socket="Emission" to_node="Output" to_socket="Surface" />
+		  </shader>
+		</light>
+	  </transform>
+	  
+	<transform matrix="-3.1598424911499023 0.010669655166566372 -4.0128278732299805 -38.358909606933594  -3.226565361022949 -3.0434556007385254 2.5326192378997803 3.6010513305664062  -2.385828733444214 4.101800441741943 1.8895920515060425 327.7894287109375  0.0 0.0 0.0 1.0 ">
+	   <light cast_shadow="True"  cvisibility.diffuse="True" cvisibility.glossy="True" cvisibility.scatter="True" cvisibility.shadow="True" cvisibility.transmission="True" max_bounces="1024" name="Light_Main" samples="1" size="0.15000000596046448" type="distant" use_mis="True">
+		 <shader>
+		   <emission name="Emission">
+			 <input name="Color" type="color" value="1.0 1.0 1.0" />
+			  <input name="Strength" type="float" value="1.000000" />
+			</emission>
+			<connect from_node="Emission" from_socket="Emission" to_node="Output" to_socket="Surface" />
+		  </shader>
+		</light>
+	  </transform>
+	  
+	<transform matrix="0.7933820486068726 0.05964786931872368 15.441131591796875 84.11238098144531  -0.6897706985473633 0.5659677982330322 13.18249797821045 43.810054779052734  -0.35950925946235657 -0.9542577266693115 8.783685684204102 336.7864990234375  0.0 0.0 0.0 1.0 ">
+	   <light cast_shadow="True"  cvisibility.diffuse="True" cvisibility.glossy="True" cvisibility.scatter="True" cvisibility.shadow="True" cvisibility.transmission="True" max_bounces="1024" name="Light_Sub02" samples="1" size="0.30000001192092896" type="distant" use_mis="True">
+		 <shader>
+		   <emission name="Emission">
+			 <input name="Color" type="color" value="1.0 1.0 1.0" />
+			  <input name="Strength" type="float" value="0.300000" />
+			</emission>
+			<connect from_node="Emission" from_socket="Emission" to_node="Output" to_socket="Surface" />
+		  </shader>
+		</light>
+	  </transform>
+	  
+	<transform matrix="-2.7398862838745117 -1.56361722946167 -4.016918182373047 -35.04486083984375  -2.870922565460205 -2.888441324234009 3.082566738128662 33.427703857421875  -3.2153279781341553 3.91145920753479 0.6705657839775085 327.7894287109375  0.0 0.0 0.0 1.0 ">
+	   <light cast_shadow="True"  cvisibility.diffuse="True" cvisibility.glossy="True" cvisibility.scatter="True" cvisibility.shadow="True" cvisibility.transmission="True" max_bounces="1024" name="Light_Sub01" samples="1" size="0.800000011920929" type="distant" use_mis="True">
+		 <shader>
+		   <emission name="Emission">
+			 <input name="Color" type="color" value="1.0 1.0 1.0" />
+			  <input name="Strength" type="float" value="0.500000" />
+			</emission>
+			<connect from_node="Emission" from_socket="Emission" to_node="Output" to_socket="Surface" />
+		  </shader>
+		</light>
+	  </transform>
+	  
+	<transform matrix="0.003315555164590478 -0.4895501136779785 11.75193977355957 99.37075805664062  0.4514111876487732 0.4784010052680969 7.84942626953125 -8.560134887695312  -0.6199080944061279 0.34574875235557556 5.778732776641846 322.7646179199219  0.0 0.0 0.0 1.0 ">
+	   <light cast_shadow="True"  cvisibility.diffuse="True" cvisibility.glossy="True" cvisibility.scatter="True" cvisibility.shadow="True" cvisibility.transmission="True" max_bounces="1024" name="Light_Sub03" samples="1" size="0.15000000596046448" type="distant" use_mis="True">
+		 <shader>
+		   <emission name="Emission">
+			 <input name="Color" type="color" value="0.22025635838508606 0.22025635838508606 0.22025635838508606" />
+			  <input name="Strength" type="float" value="1.000000" />
+			</emission>
+			<connect from_node="Emission" from_socket="Emission" to_node="Output" to_socket="Surface" />
+		  </shader>
+		</light>
+	  </transform>
+  </preset>
+  
+<preset name="MECHANIC_RR">
+	<transform matrix="1.2980480194091797 1.8887859582901 -4.564544677734375 -69.29884338378906  -1.2620012760162354 4.689683437347412 1.5816848278045654 8.619705200195312  4.775974273681641 0.7258523106575012 1.6585277318954468 312.8705139160156  0.0 0.0 0.0 1.0 ">
+	   <light cast_shadow="True"  cvisibility.diffuse="True" cvisibility.glossy="True" cvisibility.scatter="True" cvisibility.shadow="True" cvisibility.transmission="True" max_bounces="1024" name="Light_Sub04" samples="1" size="0.10000000149011612" type="distant" use_mis="True">
+		 <shader>
+		   <emission name="Emission">
+			 <input name="Color" type="color" value="1.0 1.0 1.0" />
+			  <input name="Strength" type="float" value="0.200000" />
+			</emission>
+			<connect from_node="Emission" from_socket="Emission" to_node="Output" to_socket="Surface" />
+		  </shader>
+		</light>
+	  </transform>
+	  
+	<transform matrix="-3.226564407348633 -3.0434556007385254 2.5326201915740967 32.916290283203125  3.1598432064056396 -0.010668965987861156 4.012827396392822 57.13997268676758  -2.385828733444214 4.101800441741943 1.8895920515060425 327.7894287109375  0.0 0.0 0.0 1.0 ">
+	   <light cast_shadow="True"  cvisibility.diffuse="True" cvisibility.glossy="True" cvisibility.scatter="True" cvisibility.shadow="True" cvisibility.transmission="True" max_bounces="1024" name="Light_Main" samples="1" size="0.15000000596046448" type="distant" use_mis="True">
+		 <shader>
+		   <emission name="Emission">
+			 <input name="Color" type="color" value="1.0 1.0 1.0" />
+			  <input name="Strength" type="float" value="1.000000" />
+			</emission>
+			<connect from_node="Emission" from_socket="Emission" to_node="Output" to_socket="Surface" />
+		  </shader>
+		</light>
+	  </transform>
+	  
+	<transform matrix="-0.689770519733429 0.5659677982330322 13.182501792907715 73.1252670288086  -0.7933822274208069 -0.05964772775769234 -15.441128730773926 -65.33132934570312  -0.35950925946235657 -0.9542577266693115 8.783685684204102 336.7864990234375  0.0 0.0 0.0 1.0 ">
+	   <light cast_shadow="True"  cvisibility.diffuse="True" cvisibility.glossy="True" cvisibility.scatter="True" cvisibility.shadow="True" cvisibility.transmission="True" max_bounces="1024" name="Light_Sub02" samples="1" size="0.30000001192092896" type="distant" use_mis="True">
+		 <shader>
+		   <emission name="Emission">
+			 <input name="Color" type="color" value="1.0 1.0 1.0" />
+			  <input name="Strength" type="float" value="0.300000" />
+			</emission>
+			<connect from_node="Emission" from_socket="Emission" to_node="Output" to_socket="Surface" />
+		  </shader>
+		</light>
+	  </transform>
+	  
+	<transform matrix="-2.8709213733673096 -2.8884403705596924 3.082568645477295 62.74293899536133  2.7398877143859863 1.5636184215545654 4.016916751861572 53.825923919677734  -3.2153279781341553 3.91145920753479 0.6705657839775085 327.7894287109375  0.0 0.0 0.0 1.0 ">
+	   <light cast_shadow="True"  cvisibility.diffuse="True" cvisibility.glossy="True" cvisibility.scatter="True" cvisibility.shadow="True" cvisibility.transmission="True" max_bounces="1024" name="Light_Sub01" samples="1" size="0.800000011920929" type="distant" use_mis="True">
+		 <shader>
+		   <emission name="Emission">
+			 <input name="Color" type="color" value="1.0 1.0 1.0" />
+			  <input name="Strength" type="float" value="0.500000" />
+			</emission>
+			<connect from_node="Emission" from_socket="Emission" to_node="Output" to_socket="Surface" />
+		  </shader>
+		</light>
+	  </transform>
+	  
+	<transform matrix="0.4514111876487732 0.4784011244773865 7.849423885345459 20.75507354736328  -0.003315603593364358 0.48954999446868896 -11.751941680908203 -80.58969116210938  -0.6199080944061279 0.34574878215789795 5.778731822967529 322.7646179199219  0.0 0.0 0.0 1.0 ">
+	   <light cast_shadow="True"  cvisibility.diffuse="True" cvisibility.glossy="True" cvisibility.scatter="True" cvisibility.shadow="True" cvisibility.transmission="True" max_bounces="1024" name="Light_Sub03" samples="1" size="0.15000000596046448" type="distant" use_mis="True">
+		 <shader>
+		   <emission name="Emission">
+			 <input name="Color" type="color" value="0.22025635838508606 0.22025635838508606 0.22025635838508606" />
+			  <input name="Strength" type="float" value="1.000000" />
+			</emission>
+			<connect from_node="Emission" from_socket="Emission" to_node="Output" to_socket="Surface" />
+		  </shader>
+		</light>
+	  </transform>
+  </preset>
+
+<preset name="NO_LIGHT">
+  </preset>
+
+<transform matrix="0.029952868819236755 0.0009242899250239134 -0.026494774967432022 -95.64856719970703  -0.025490472093224525 0.011988305486738682 -0.028399262577295303 -125.39697265625  0.007284453138709068 0.03815007209777832 0.009566112421452999 235.7397918701172  0.0 0.0 0.0 1.0 ">
+   <camera aperture_ratio="1.0" aperturesize="0.0" blades="0" bladesrotation_deg="0.0" convergence_distance="1.9499999284744263" eyesight.aperture_type="radius" eyesight.lens_mm="50.0" eyesight.ortho_scale="6.0" eyesight.pixelaspect.x="1.0" eyesight.pixelaspect.y="1.0" eyesight.shift.x="0.0" eyesight.shift.y="0.0" farclip="8000.0" focaldistance="0.0" interocular_distance="0.06499999761581421" motion_position="center" name="CAMERA" nearclip="0.10000000149011612" resolution_percentage="100" resolution_x="1920" resolution_y="1080" rolling_shutter_duration="0.10000000149011612" rolling_shutter_type="none" sensor_fit="horizontal" sensor_size_mm="36.0" shutter_curve="1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0" shuttertime="0.5" type="perspective" />
+  </transform>
+  
+  <transform matrix="0.0003338201786391437 0.03355976939201355 -0.021763090044260025 -98.30950927734375  -0.03998710960149765 -0.00024225880042649806 -0.000986930332146585 -93.90677642822266  -0.0009598357719369233 0.021764302626252174 0.033546917140483856 270.86114501953125  0.0 0.0 0.0 1.0 ">
+   <camera aperture_ratio="1.0" aperturesize="0.0" blades="0" bladesrotation_deg="0.0" convergence_distance="1.9499999284744263" eyesight.aperture_type="radius" eyesight.lens_mm="50.0" eyesight.ortho_scale="6.0" eyesight.pixelaspect.x="1.0" eyesight.pixelaspect.y="1.0" eyesight.shift.x="0.0" eyesight.shift.y="0.0" farclip="8000.0" focaldistance="0.0" interocular_distance="0.06499999761581421" motion_position="center" name="SETTINGS" nearclip="0.10000000149011612" resolution_percentage="100" resolution_x="1920" resolution_y="1080" rolling_shutter_duration="0.10000000149011612" rolling_shutter_type="none" sensor_fit="horizontal" sensor_size_mm="36.0" shutter_curve="1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0" shuttertime="0.5" type="perspective" />
+  </transform>
+  
+<transform matrix="1.1924880638503055e-08 -4.371138828673793e-08 -1.0 -150.7122039794922  -1.0 -5.212531172515413e-16 -1.1924880638503055e-08 -91.73141479492188  0.0 1.0 -4.371138828673793e-08 249.26739501953125  0.0 0.0 0.0 1.0 ">
+   <camera aperture_ratio="1.0" aperturesize="0.0" blades="0" bladesrotation_deg="0.0" convergence_distance="1.9499999284744263" eyesight.aperture_type="radius" eyesight.lens_mm="50.0" eyesight.ortho_scale="6.0" eyesight.pixelaspect.x="1.0" eyesight.pixelaspect.y="1.0" eyesight.shift.x="0.0" eyesight.shift.y="0.0" farclip="8000.0" focaldistance="0.0" interocular_distance="0.06499999761581421" motion_position="center" name="LEFT" nearclip="0.10000000149011612" resolution_percentage="100" resolution_x="1920" resolution_y="1080" rolling_shutter_duration="0.10000000149011612" rolling_shutter_type="none" sensor_fit="horizontal" sensor_size_mm="36.0" shutter_curve="1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0" shuttertime="0.5" type="perspective" />
+  </transform>
+  
+<transform matrix="-4.371138828673793e-08 4.371138828673793e-08 1.0 -7.163177490234375  1.0 1.910685676922942e-15 4.371138828673793e-08 -91.73141479492188  0.0 1.0 -4.371138828673793e-08 249.26739501953125  0.0 0.0 0.0 1.0 ">
+   <camera aperture_ratio="1.0" aperturesize="0.0" blades="0" bladesrotation_deg="0.0" convergence_distance="1.9499999284744263" eyesight.aperture_type="radius" eyesight.lens_mm="50.0" eyesight.ortho_scale="6.0" eyesight.pixelaspect.x="1.0" eyesight.pixelaspect.y="1.0" eyesight.shift.x="0.0" eyesight.shift.y="0.0" farclip="8000.0" focaldistance="0.0" interocular_distance="0.06499999761581421" motion_position="center" name="RIGHT" nearclip="0.10000000149011612" resolution_percentage="100" resolution_x="1920" resolution_y="1080" rolling_shutter_duration="0.10000000149011612" rolling_shutter_type="none" sensor_fit="horizontal" sensor_size_mm="36.0" shutter_curve="1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0" shuttertime="0.5" type="perspective" />
+  </transform>
+  
+<transform matrix="1.0 -1.7484555314695172e-07 0.0 -78.93769073486328  1.7484555314695172e-07 1.0 0.0 -91.73141479492188  0.0 0.0 1.0 321.0419006347656  0.0 0.0 0.0 1.0 ">
+   <camera aperture_ratio="1.0" aperturesize="0.0" blades="0" bladesrotation_deg="0.0" convergence_distance="1.9499999284744263" eyesight.aperture_type="radius" eyesight.lens_mm="50.0" eyesight.ortho_scale="6.0" eyesight.pixelaspect.x="1.0" eyesight.pixelaspect.y="1.0" eyesight.shift.x="0.0" eyesight.shift.y="0.0" farclip="8000.0" focaldistance="0.0" interocular_distance="0.06499999761581421" motion_position="center" name="TOP" nearclip="0.10000000149011612" resolution_percentage="100" resolution_x="1920" resolution_y="1080" rolling_shutter_duration="0.10000000149011612" rolling_shutter_type="none" sensor_fit="horizontal" sensor_size_mm="36.0" shutter_curve="1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0" shuttertime="0.5" type="perspective" />
+  </transform>
+  
+<transform matrix="1.0 8.742277657347586e-08 -8.742277657347586e-08 -78.93769073486328  8.742277657347586e-08 -1.0 -7.642742707691767e-15 -91.73141479492188  -8.742277657347586e-08 -0.0 -1.0 177.49288940429688  0.0 0.0 0.0 1.0 ">
+   <camera aperture_ratio="1.0" aperturesize="0.0" blades="0" bladesrotation_deg="0.0" convergence_distance="1.9499999284744263" eyesight.aperture_type="radius" eyesight.lens_mm="50.0" eyesight.ortho_scale="6.0" eyesight.pixelaspect.x="1.0" eyesight.pixelaspect.y="1.0" eyesight.shift.x="0.0" eyesight.shift.y="0.0" farclip="8000.0" focaldistance="0.0" interocular_distance="0.06499999761581421" motion_position="center" name="BOTTOM" nearclip="0.10000000149011612" resolution_percentage="100" resolution_x="1920" resolution_y="1080" rolling_shutter_duration="0.10000000149011612" rolling_shutter_type="none" sensor_fit="horizontal" sensor_size_mm="36.0" shutter_curve="1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0" shuttertime="0.5" type="perspective" />
+  </transform>
+  
+<transform matrix="1.0 2.848596196165093e-14 1.7484556735780643e-07 -78.93769073486328  1.7484555314695172e-07 -1.6292069915380125e-07 -1.0000001192092896 -163.5059356689453  0.0 1.0000001192092896 -1.6292069915380125e-07 249.2673797607422  0.0 0.0 0.0 1.0 ">
+   <camera aperture_ratio="1.0" aperturesize="0.0" blades="0" bladesrotation_deg="0.0" convergence_distance="1.9499999284744263" eyesight.aperture_type="radius" eyesight.lens_mm="50.0" eyesight.ortho_scale="6.0" eyesight.pixelaspect.x="1.0" eyesight.pixelaspect.y="1.0" eyesight.shift.x="0.0" eyesight.shift.y="0.0" farclip="8000.0" focaldistance="0.0" interocular_distance="0.06499999761581421" motion_position="center" name="FRONT" nearclip="0.10000000149011612" resolution_percentage="100" resolution_x="1920" resolution_y="1080" rolling_shutter_duration="0.10000000149011612" rolling_shutter_type="none" sensor_fit="horizontal" sensor_size_mm="36.0" shutter_curve="1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0" shuttertime="0.5" type="perspective" />
+  </transform>
+  
+<transform matrix="-1.000000238418579 -1.4242980980825465e-14 -8.742278367890322e-08 -78.93769073486328  -8.742279788975793e-08 1.6292069915380125e-07 1.0000001192092896 -19.956893920898438  0.0 1.0000001192092896 -1.6292069915380125e-07 249.2673797607422  0.0 0.0 0.0 1.0 ">
+   <camera aperture_ratio="1.0" aperturesize="0.0" blades="0" bladesrotation_deg="0.0" convergence_distance="1.9499999284744263" eyesight.aperture_type="radius" eyesight.lens_mm="50.0" eyesight.ortho_scale="6.0" eyesight.pixelaspect.x="1.0" eyesight.pixelaspect.y="1.0" eyesight.shift.x="0.0" eyesight.shift.y="0.0" farclip="8000.0" focaldistance="0.0" interocular_distance="0.06499999761581421" motion_position="center" name="BACK" nearclip="0.10000000149011612" resolution_percentage="100" resolution_x="1920" resolution_y="1080" rolling_shutter_duration="0.10000000149011612" rolling_shutter_type="none" sensor_fit="horizontal" sensor_size_mm="36.0" shutter_curve="1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0" shuttertime="0.5" type="perspective" />
+  </transform>
+  
+</eyesight>
