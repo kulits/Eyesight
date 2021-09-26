@@ -1,0 +1,5 @@
+macOS libraries with deployment target 10.9 and libc++ for C++11 support.
+
+Built using the automated blender-dependencies build scripts. When upgrading
+or adding libraries, use the script so that other developers can inspect and
+redo the exact steps.
