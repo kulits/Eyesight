@@ -1,2 +1,0 @@
-@echo off
-..\eyesight.exe --daefile animation_visibility_materialcolor.dae --ground --animation --samples 64 --frame-start 1 --frame-end 60 --fps 24  --width 640  --output animation_visibility_materialcolor.mov

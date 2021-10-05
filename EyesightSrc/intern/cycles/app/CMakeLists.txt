@@ -304,7 +304,13 @@ if(WITH_CYCLES_STANDALONE)
 		)
 	endif()
 
-	add_executable(eyesight ${SRC})
+    if (APPLE)
+        add_executable(eyesight MACOSX_BUNDLE ${SRC})
+        set_target_properties(eyesight PROPERTIES
+            MACOSX_BUNDLE_INFO_PLIST ${CMAKE_SOURCE_DIR}/build_files/cmake/Modules/MacOSXBundleInfo.plist.in )
+    else()
+        add_executable(eyesight ${SRC})
+    endif()
 	cycles_target_link_libraries(eyesight)
 	#add_dependencies(eyesight settings_khm)
 
