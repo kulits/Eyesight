@@ -3636,15 +3636,21 @@ int main(int argc, const char **argv)
 #ifdef _WIN32
     char myPath[_MAX_PATH + 1];
     ::GetModuleFileName(NULL, myPath, _MAX_PATH);
+    g_upCyclesStandalone->SetExecutingpath(path_standardize(path_dirname(myPath)));
 #elif defined (__APPLE__)
-    char myPath[1024];
-    uint32_t size = sizeof(myPath);
-    _NSGetExecutablePath(myPath, &size);
+    {
+        //char myPath[1024];
+        //uint32_t size = sizeof(myPath);
+        //_NSGetExecutablePath(myPath, &size);
+        fs::path full_path(fs::current_path());
+        g_upCyclesStandalone->SetExecutingpath(path_standardize(full_path.string()));
+    }
 #else 
     char myPath[1024] = { 0 };
     readlink("/proc/self/exe", myPath, 1024);
-#endif
     g_upCyclesStandalone->SetExecutingpath(path_standardize(path_dirname(myPath)));
+#endif
+
     util_logging_init(argv[0]);
 
     movie_init();
