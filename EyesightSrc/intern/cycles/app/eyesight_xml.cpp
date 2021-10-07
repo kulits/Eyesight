@@ -4233,7 +4233,7 @@ bool ccl::xml_read_file(XmlReadFileParam& param)
                 state.vecXmlDoc.push_back(pDoc);
 
                 state.base = path_dirname(param.strFilepath);
-                ccl::xml_read_include(state, *pDoc, path_filename(param.strFilepath), true);
+                ccl::xml_read_include(state, *pDoc, path_filename(param.strFilepath), false);
                 if (state.has_error_reported() == true)
                 {
                     bParseError = true;
