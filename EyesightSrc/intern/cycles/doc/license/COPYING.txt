@@ -1,5 +1,5 @@
 Eyesight
-Copyright(c) 2018 KOG Corporation.
+Copyright(c) 2018 the LEGO Group.
 All rights reserved.
 
 Eyesight is a standalone renderer, customized and optimized to brick rendering.
