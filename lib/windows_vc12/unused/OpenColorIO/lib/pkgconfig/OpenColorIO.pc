@@ -1,0 +1,10 @@
+prefix=E:/db3/blender_dependencies.git/trunk/S/VS1286R/Release/opencolorio
+exec_prefix=E:/db3/blender_dependencies.git/trunk/S/VS1286R/Release/opencolorio
+includedir=${prefix}/include
+libdir=${exec_prefix}/lib
+
+Name: OpenColorIO
+Description: A color management framework for visual effects and animation
+Version: 1.0.9
+Cflags: -I${includedir}
+Libs: -L${libdir} -lOpenColorIO
